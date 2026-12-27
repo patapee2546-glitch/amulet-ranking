@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>จัดอันดับพระและสายมูน่าขาย 2026</title>
+<meta name="description" content="อันดับสายมูและพระสะสมที่น่าเอามาขาย พร้อมเหตุผล กลุ่มลูกค้า และช่องทางขาย">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Kodchasan:wght@500;600;700&family=Pridi:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0}
+[hidden]{display:none!important}
+.tabs{display:flex;justify-content:center;gap:.5rem;padding:.7rem 1rem;background:#fff;border-bottom:1px solid #D5D3DC;font-family:"Anuphan","Sukhumvit Set","Thonburi",sans-serif}
+.tabs button{font:600 1.0625rem/1.4 inherit;font-family:inherit;color:#2A2145;background:none;border:1px solid #8B86A0;border-radius:4px;padding:.6rem 1.2rem;cursor:pointer}
+.tabs button[aria-selected=true]{background:#4B2E91;border-color:#4B2E91;color:#fff}
+.tabs button#col-tab[aria-selected=true]{background:#6E1A2B;border-color:#6E1A2B}
+.tabs button:focus-visible{outline:3px solid #C79A45;outline-offset:2px}
+@media print{.tabs{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#mu-page{
+&{--paper:#F3F1F9;--sheet:#fff;--ink:#2A2145;--soft:#5F5778;--line:#D8D2E8;--main:#4B2E91;--warn:#A3302B;
+--display:"Kodchasan","Thonburi",sans-serif;--body:"Anuphan","Sukhumvit Set","Thonburi",sans-serif}
+*{box-sizing:border-box}
+
+&{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.75 var(--body)}
+.wrap{width:min(68rem,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.45;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--main);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--main);outline-offset:3px;border-radius:3px}
+.keep{white-space:nowrap}
+.top{background:#E4DDF4}
+.top .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:2rem;align-items:center;padding:2.5rem 0}
+.top h1{font-size:clamp(1.8rem,3.8vw,2.75rem)}
+.top p{margin-top:1rem;max-width:34em}
+.top .cap{font-size:.95rem;color:var(--soft)}
+.brace{width:100%;height:auto;display:block}
+.brace text{font:600 29px var(--display);fill:var(--ink)}
+.brace a:hover text{text-decoration:underline}
+section{padding-top:3.25rem}
+h2{font-size:clamp(1.45rem,3vw,2rem)}
+.lead{max-width:43em;color:var(--soft);margin-top:.5rem}
+.list{list-style:none;margin:1.5rem 0 0;padding:0;background:var(--sheet)}
+.item{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:1.25rem;padding:1.9rem 1.75rem;border-top:1px solid var(--line)}
+.item:first-child{border:0}
+.bead{width:4.4rem;height:4.4rem;border-radius:50%;display:grid;place-items:center;font:700 1.7rem/1 var(--display);color:var(--t);background:radial-gradient(circle at 32% 28%,#ffffffb8 0 7%,transparent 24%),var(--c)}
+.item h3{font-size:1.45rem}
+.verdict{font-weight:500;max-width:40em}
+.vol{margin:.35rem 0 1rem;color:var(--soft)}
+.vol b{color:var(--ink);font:600 1.15rem var(--display)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1rem 2rem;margin:0}
+.facts dt{font-weight:600}
+.facts dd{margin:0;max-width:34em}
+.facts .risk dt{color:var(--warn)}
+.scroll{overflow-x:auto;margin-top:1.25rem;background:var(--sheet)}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:.85rem 1.1rem;border-bottom:1px solid var(--line)}
+thead th{font-weight:600;border-bottom:2px solid var(--main)}
+.season{min-width:50rem}
+.season th,.season td{padding:.55rem .35rem;border:0;text-align:center;font-size:.95rem}
+.season tbody th{text-align:left;padding-left:1.1rem;white-space:nowrap;font-size:1.0625rem}
+.season td{border:2px solid #fff}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 2.5rem;margin-top:1.25rem}
+.cols h3{font-size:1.15rem}
+.cols ul{margin:.4rem 0 0;padding-left:1.2rem}
+.no h3{color:var(--warn)}
+.steps{max-width:44em;margin:1.1rem 0 0;padding-left:1.5rem}
+.steps li{margin-bottom:.7rem;padding-left:.3rem}
+.limits{margin-top:3.5rem;background:#E4DDF4;padding:2.25rem 0 2.75rem}
+.limits ul{max-width:47em;margin:.9rem 0 0;padding-left:1.2rem}
+.limits li{margin-bottom:.45rem}
+@media(max-width:46rem){
+ .top .wrap{grid-template-columns:1fr;gap:1rem;padding:2rem 0 1.5rem}
+ .item{grid-template-columns:1fr;gap:.8rem;padding:1.5rem 1.1rem}
+ .bead{width:3.4rem;height:3.4rem;font-size:1.35rem}
+ .facts,.cols{grid-template-columns:1fr}
+ .stack thead{display:none}
+ .stack tr,.stack th,.stack td{display:block;border:0;padding:.15rem 1.1rem}
+ .stack tr{padding:1rem 0;border-bottom:1px solid var(--line)}
+ .stack td::before{content:attr(data-l) " ";font-weight:600}
+}
+@media(prefers-reduced-motion:reduce){}
+@media print{.item{break-inside:avoid}}
+}
+#col-page{
+&{--paper:#EDF1EF;--sheet:#fff;--ink:#22302B;--soft:#55655F;--line:#CBD5D0;--felt:#6E1A2B;--felt-deep:#571321;--brass:#C79A45;--good:#1F6B4D;--warn:#9A3412;
+--display:"Pridi","Thonburi",serif;--body:"Anuphan","Sukhumvit Set","Thonburi",sans-serif}
+*{box-sizing:border-box}
+
+&{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.75 var(--body)}
+.wrap{width:min(68rem,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.4;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--felt);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.top{padding:3.5rem 0 2rem}
+.top h1{font-size:clamp(1.9rem,4.6vw,3.1rem);max-width:21em}
+.top p{max-width:42em;margin-top:1rem;color:var(--soft)}
+/* แผงพระ */
+.tray{background:var(--felt);border:10px solid #8A6A3A;border-radius:6px;box-shadow:inset 0 0 0 2px var(--felt-deep),inset 0 8px 22px #3d0b17;padding:1.75rem 1rem 1.25rem;display:grid;grid-template-columns:repeat(5,1fr);gap:1.5rem .5rem;list-style:none;margin:0}
+.tray a{display:grid;justify-items:center;gap:.6rem;color:#fff;text-decoration:none;text-align:center;font-weight:500;line-height:1.45;padding:.35rem .2rem;border-radius:4px}
+.tray a:hover .name{text-decoration:underline}
+.tray a:focus-visible{outline-color:#fff}
+.tray svg{width:4.4rem;height:5.2rem;overflow:visible}
+.piece{fill:#E9D9B4;stroke:var(--brass);stroke-width:5}
+.tray text{font:600 34px var(--display);fill:var(--felt-deep);text-anchor:middle}
+.note{font-size:.95rem;color:var(--soft);margin-top:.8rem}
+section{padding:3.25rem 0 0}
+section>h2,.wrap>h2{font-size:clamp(1.45rem,3vw,2rem)}
+.lead{max-width:42em;color:var(--soft);margin-top:.5rem}
+/* เรียงลำดับ */
+.sort{position:sticky;top:0;z-index:2;background:var(--paper);display:flex;gap:.5rem;align-items:center;padding:.75rem 0;margin-top:1rem;overflow-x:auto}
+.sort span{white-space:nowrap;color:var(--soft)}
+.sort button{font:500 1rem/1.4 var(--body);color:var(--ink);background:none;border:1px solid #8FA099;border-radius:4px;padding:.55rem .9rem;white-space:nowrap;cursor:pointer}
+.sort button[aria-pressed=true]{background:var(--felt);border-color:var(--felt);color:#fff}
+.list{list-style:none;margin:0;padding:0}
+.item{background:var(--sheet);border-top:1px solid var(--line);padding:1.9rem 1.75rem 2rem;display:grid;grid-template-columns:4rem minmax(0,1fr);gap:0 1.25rem}
+.item:first-child{border-top:0}
+.rank{font:500 2.7rem/1.1 var(--display);color:var(--felt);font-variant-numeric:tabular-nums}
+.item h3{font-size:1.5rem}
+.verdict{font-weight:500;margin-top:.15rem;max-width:40em}
+.nums{display:grid;grid-template-columns:minmax(12rem,1.7fr) 1fr 1fr;gap:1.25rem;margin:1.1rem 0 1.2rem}
+.nums dt{font-size:.93rem;color:var(--soft);line-height:1.5}
+.nums dd{margin:0;font:500 1.3rem/1.4 var(--display);font-variant-numeric:tabular-nums}
+.nums small{font:400 .9rem var(--body);color:var(--soft)}
+.bar{position:relative;height:10px;background:#DCE4E0;border-radius:2px;margin-top:.35rem;max-width:20rem}
+.bar i{display:block;height:100%;background:var(--good);border-radius:2px}
+.bar.low i{background:var(--warn)}
+.bar b{position:absolute;left:35%;top:-4px;height:18px;width:2px;background:var(--ink)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 2rem;margin:0}
+.facts dt{font-weight:600}
+.facts dd{margin:0;max-width:34em}
+.facts .risk dt{color:var(--warn)}
+.scroll{overflow-x:auto;margin-top:1.25rem;background:var(--sheet)}
+table{border-collapse:collapse;width:100%;min-width:46rem}
+th,td{text-align:left;vertical-align:top;padding:.9rem 1.1rem;border-bottom:1px solid var(--line)}
+thead th{font-weight:600;border-bottom:2px solid var(--felt)}
+tbody th{font-weight:600;white-space:nowrap}
+.avoid{list-style:none;padding:0;margin:1.25rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 2.5rem}
+.avoid strong{color:var(--warn)}
+.steps{margin:1.1rem 0 0;padding-left:1.5rem;max-width:44em}
+.steps li{margin-bottom:.7rem;padding-left:.3rem}
+.limits{margin-top:3.5rem;background:#DDE6E1;padding:2.25rem 0 2.75rem}
+.limits p,.limits ul{max-width:46em;margin:.8rem 0 0}
+.limits li{margin-bottom:.4rem}
+@media(max-width:44rem){
+ .top{padding-top:2rem}
+ .tray{grid-template-columns:repeat(2,1fr);border-width:7px}
+ .item{grid-template-columns:1fr;padding:1.5rem 1.1rem}
+ .nums{grid-template-columns:1fr 1fr}.nums>div:first-child{grid-column:1/-1}
+ .facts,.avoid{grid-template-columns:1fr}
+ .platforms{min-width:0}.platforms thead{display:none}
+ .platforms tr,.platforms th,.platforms td{display:block;white-space:normal;border:0;padding:.15rem 1.1rem}
+ .platforms tr{padding:1rem 0;border-bottom:1px solid var(--line)}
+ .platforms td::before{content:attr(data-l) " ";font-weight:600}
+}
+@media(prefers-reduced-motion:reduce){}
+@media print{.sort{display:none}.item{break-inside:avoid}}
+}
+</style>
+</head>
+<body>
+<div class="tabs" role="tablist" aria-label="เลือกตลาด"><button role="tab" id="mu-tab" aria-controls="mu-page">สายมู</button><button role="tab" id="col-tab" aria-controls="col-page">พระสะสม</button></div>
+<div id="mu-page" role="tabpanel" aria-labelledby="mu-tab">
+<header class="top"><div class="wrap">
+<div>
+<h1>สายมู เริ่มที่<span class="keep">พระพิฆเนศ</span> ขายเป็นกำไลหรือจี้</h1>
+<p>พระพิฆเนศมีคนค้นมากที่สุด เดือนละ 110,000 ครั้ง ส่วนคนที่ซื้อของสายมูออนไลน์เลือกกำไลและเครื่องประดับมากที่สุด ใช้ TikTok ให้คนรู้จัก แล้วปิดการขายใน Facebook หรือ LINE</p>
+<p class="cap">ลูกปัดยิ่งใหญ่ คนยิ่งค้นหาเยอะ กดเพื่อดูรายละเอียด</p>
+</div>
+<nav aria-label="อันดับสายมู 8 กลุ่ม"><svg class="brace" id="mu-brace" viewBox="25 15 745 535"></svg></nav>
+</div></header>
+
+<main class="wrap">
+<section aria-labelledby="mu-h-rank">
+<h2 id="mu-h-rank">8 กลุ่มที่น่าเอามาขาย</h2>
+<p class="lead">ผมเรียงจากยอดค้นหา ความง่ายในการทำเป็นของใส่ติดตัว และความเสี่ยงเรื่องกฎ เป็นการชั่งน้ำหนักของผมเอง ยังไม่มียอดขายจริงมายืนยัน</p>
+<ol class="list" id="mu-list"></ol>
+<p class="lead">ตัวสำรองที่คนค้นสม่ำเสมอคือเจ้าแม่กวนอิม (27,100 ครั้ง) และพระสังกัจจายน์ (22,200 ครั้ง) ส่วนวอลเปเปอร์สายมู (9,900 ครั้ง) เหมาะทำเป็นของแถม เพราะไม่ต้องสต็อก</p>
+</section>
+
+<section aria-labelledby="mu-h-aj">
+<h2 id="mu-h-aj">สายอาจารย์และไอ้ไข่</h2>
+<p class="lead">คนค้นหาชื่ออาจารย์น้อยกว่าองค์เทพมาก เหมาะขายกลุ่มลูกศิษย์ที่รู้จักอยู่แล้ว ไม่เหมาะใช้เปิดตลาดใหม่</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>ชื่อ</th><th>คนค้นต่อเดือน</th><th>ความเห็น</th></tr></thead>
+<tbody>
+<tr><th>ไอ้ไข่ วัดเจดีย์</th><td data-l="คนค้น:">“ไอไข่” 5,400 และ “วัดเจดีย์” 6,600</td><td data-l="ความเห็น:">กระแสลง คำว่าวัดเจดีย์ลดจาก 8,100 เหลือ 3,600 ใน 12 เดือน รับเฉพาะเมื่อมีลูกค้าสั่ง (Google ไม่แสดงยอดของคำว่า “ไอ้ไข่”)</td></tr>
+<tr><th>อาจารย์ไข่</th><td data-l="คนค้น:">1,600</td><td data-l="ความเห็น:">ใช้ตัดสินใจไม่ได้ เพราะน่าจะปนกับอาจารย์ไข่ มาลีฮวนน่า ที่เป็นนักร้อง (2,900)</td></tr>
+<tr><th>หุ่นพยนต์</th><td data-l="คนค้น:">9,900</td><td data-l="ความเห็น:">มากสุดในกลุ่มนี้ เคยขึ้นถึง 14,800 ในเดือน ต.ค. แต่เสี่ยงถูกมองเป็นไสยศาสตร์บน TikTok</td></tr>
+<tr><th>อินคู่ และสาลิกาลิ้นทอง</th><td data-l="คนค้น:">1,600 และ 1,300</td><td data-l="ความเห็น:">สายความรักและการเจรจา สาลิกาขึ้นจาก 720 เป็น 1,600</td></tr>
+<tr><th>ครูบากฤษณะ</th><td data-l="คนค้น:">1,300</td><td data-l="ความเห็น:">รายงานปี 2026 ระบุว่าผีเสื้อของท่านมีขายในจีน แต่คนไทยค้นไม่มาก</td></tr>
+<tr><th>อาจารย์หนู กันภัย และอาจารย์เปล่ง</th><td data-l="คนค้น:">720 และ 480</td><td data-l="ความเห็น:">ตลาดเฉพาะกลุ่ม ต้องมีหลักฐานว่ารับจากอาจารย์จริง</td></tr>
+</tbody></table></div>
+</section>
+
+<section aria-labelledby="mu-h-who">
+<h2 id="mu-h-who">ใครซื้อ และซื้อเพราะอะไร</h2>
+<p class="lead">จาก<a href="https://thaipublica.org/?p=365959">แบบสำรวจวิจัยกรุงศรี 1,213 คน</a> ก.ย.–ต.ค. 2024 คนตอบเป็นหญิงราว 2 ใน 3 และส่วนใหญ่เป็นคนทำงาน</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>กลุ่ม</th><th>เป้าหมายหลัก</th><th>ควรขายอะไร</th></tr></thead>
+<tbody>
+<tr><th>Gen Y</th><td data-l="เป้าหมาย:">การเงิน 46.6%</td><td data-l="ขาย:">กำไลปี่เซียะ พญานาค พระพิฆเนศ</td></tr>
+<tr><th>Gen X</th><td data-l="เป้าหมาย:">การเงิน 39.7%</td><td data-l="ขาย:">ท้าวเวสสุวรรณ พญาครุฑ และองค์ตั้งโต๊ะ</td></tr>
+<tr><th>Gen Z</th><td data-l="เป้าหมาย:">งานหรือการเรียน 44.2%</td><td data-l="ขาย:">จี้พระพิฆเนศราคาเบา และวอลเปเปอร์</td></tr>
+</tbody></table></div>
+<p class="lead">ของที่คนซื้อออนไลน์เคยซื้อ: กำไลและเครื่องประดับ 22.8% เครื่องรางพกพา 21.9% วอลเปเปอร์และธีมมือถือ 21.6% มีราว 1 ใน 3 ที่จ่ายเกิน 1,000 บาทต่อปี ราคาเริ่มต้นจึงควรซื้อได้ง่าย การจับคู่สินค้ากับแต่ละวัยเป็นความเห็นของผม</p>
+</section>
+
+<section aria-labelledby="mu-h-time">
+<h2 id="mu-h-time">ขายอะไรช่วงไหน</h2>
+<p class="lead">สียิ่งเข้มแปลว่าคนค้นใกล้จุดสูงสุดของคำนั้น เดือนมกราคมใกล้ที่สุด คำว่า “ปีชง” เคยขึ้นถึง 49,500 ครั้ง จึงควรเริ่มคลิปตอนนี้</p>
+<div class="scroll" tabindex="0" role="region" aria-label="ตารางยอดค้นหารายเดือน"><table class="season" id="mu-season"></table></div>
+<p class="lead">หน่วยเป็นพันครั้ง ม.ค.–พ.ย. เป็นปี 2026 ส่วน ธ.ค. เป็นปี 2025</p>
+</section>
+
+<section aria-labelledby="mu-h-plat">
+<h2 id="mu-h-plat">ขายที่ไหน</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>ช่องทาง</th><th>ใช้ทำอะไร</th><th>กฎที่ต้องรู้</th></tr></thead>
+<tbody>
+<tr><th>1. TikTok</th><td data-l="ใช้:">คลิปความหมาย วิธีบูชา และการจัดของ เพื่อหาคนใหม่</td><td data-l="กฎ:"><a href="https://seller-th.tiktok.com/university/essay?knowledge_id=6837792714000129&amp;lang=en">TikTok Shop ห้ามสินค้าไสยศาสตร์มนต์ดำ</a> และไม่ได้พูดถึงพระเครื่องตรง ๆ ให้ถามฝ่ายผู้ขายก่อนลงตะกร้า</td></tr>
+<tr><th>2. Facebook</th><td data-l="ใช้:">ปิดการขายในแชต และยิงแอดซ้ำหาคนที่ดูคลิป</td><td data-l="กฎ:"><a href="https://transparency.meta.com/policies/community-standards/fraud-scams/">ห้ามสัญญาว่าจะได้เงินหรือของจากการใช้เครื่องราง</a></td></tr>
+<tr><th>3. LINE OA</th><td data-l="ใช้:">ลูกค้าเก่า แจ้งของใหม่ตามเทศกาล</td><td data-l="กฎ:"><a href="https://lineforbusiness.com/th/service/line-ads/LINEAdsGuideline">ถ้ายิง LINE Ads</a> ต้องมีหน้าร้านถาวรหรือเป็นนิติบุคคลที่น่าเชื่อถือ</td></tr>
+<tr><th>ยังไม่ต้อง: Google</th><td data-l="ใช้:">คนค้นชื่อองค์เยอะ แต่ค้นเพื่อซื้อน้อย เช่น “จี้พระพิฆเนศ” 390 ครั้ง</td><td data-l="กฎ:">ผมยังไม่ได้ตรวจกฎ Google Ads เรื่องเครื่องราง</td></tr>
+<tr><th>ระวัง: Shopee</th><td data-l="ใช้:">อย่าใช้ขายพระเครื่อง</td><td data-l="กฎ:"><a href="https://help.shopee.co.th/portal/4/article/77249">นโยบาย เม.ย. 2025 ห้ามขายพระเครื่อง</a> ส่วนกำไลและจี้ให้ถามก่อน</td></tr>
+</tbody></table></div>
+</section>
+
+<section aria-labelledby="mu-h-copy">
+<h2 id="mu-h-copy">เขียนขายแบบไหนถึงปลอดภัย</h2>
+<div class="cols">
+<div><h3>ใช้ได้ ถ้าเป็นความจริง</h3><ul><li>“กำไลพระพิฆเนศ หินแท้ ปรับขนาดได้”</li><li>“ผ่านพิธีที่วัด… วันที่… มีรูปในอัลบั้ม”</li><li>“ตามความเชื่อ พระพิฆเนศเป็นเทพแห่งความสำเร็จ”</li></ul></div>
+<div class="no"><h3>ไม่ควรใช้</h3><ul><li>“ใส่แล้วรวย” “ถูกหวยแน่นอน”</li><li>“เสริมโชคลาภ” “แคล้วคลาด” (LINE Ads ห้าม)</li><li>“ปลุกเสกแล้ว” โดยไม่มีหลักฐาน</li></ul></div>
+</div>
+</section>
+
+<section aria-labelledby="mu-h-start">
+<h2 id="mu-h-start">ทดสอบ 30 วันก่อนสต็อกเยอะ</h2>
+<ol class="steps">
+<li>เลือกกำไลหรือจี้พระพิฆเนศ 2–3 แบบ แบบละ 10 ชิ้น ตั้งราคาทดสอบราว 290–590 บาท (ช่วงราคาที่ผมประเมินเอง)</li>
+<li>ลงคลิป TikTok วันละ 1 คลิป แบ่งเป็นความหมาย วิธีใส่ และเบื้องหลังการแพ็ก</li>
+<li>เอาคลิปที่คนทักมากสุดไปยิงแอด Facebook ค่าแอดต่อออเดอร์ต้องต่ำกว่ากำไรต่อชิ้น</li>
+<li>เก็บใบเสร็จ แหล่งที่มา และรูปพิธีไว้ตอบลูกค้า</li>
+<li>ขายครบ 20 ชิ้นแล้วค่อยเพิ่มพระแม่ลักษมีหรือปี่เซียะ</li>
+</ol>
+</section>
+</main>
+
+<footer class="limits"><div class="wrap">
+<h2>ข้อมูลนี้ยังบอกอะไรไม่ได้</h2>
+<ul>
+<li><strong>ยอดค้นหาไม่ใช่ยอดซื้อ</strong> มาจาก Google Keyword Planner ในไทย เฉลี่ย ธ.ค. 2025–พ.ย. 2026 หลายคนค้นหาคาถา รูป หรือที่ไหว้</li>
+<li><strong>ไม่มียอดขายหรือกำไรจริง</strong> แยกตามองค์หรือแพลตฟอร์ม กลุ่มลูกค้าและคลิปที่แนะนำเป็นการประเมินของผม</li>
+<li><strong>แบบสำรวจกรุงศรี</strong> เก็บปี 2024 และคนตอบกว่า 90% จบปริญญาตรีขึ้นไป จึงไม่แทนคนไทยทั้งหมด</li>
+<li><strong>เรื่องที่คนขอพร</strong> อ้างอิง<a href="https://www.infoquest.co.th/?p=571122">ข้อมูลโซเชียลของดาต้าเซ็ต</a> 19 ม.ค.–17 ก.พ. 2026: การเงิน 36.4% ความรัก 25.3% โชคลาภ 17.2% การงาน 11.7%</li>
+<li><strong>ท้าวเวสสุวรรณในตลาดสะสม</strong> มีคนประมูลได้แค่ 13% จาก 78 รายการบน DD-Pra ควรขายเป็นของบูชา ไม่ใช่ของเก็งกำไร</li>
+</ul>
+</div></footer>
+
+</div>
+<div id="col-page" role="tabpanel" aria-labelledby="col-tab">
+<header class="top"><div class="wrap">
+<h1>ถ้าเริ่มขายพระวันนี้ <span style="white-space:nowrap">หลวงพ่อกวย</span>น่าเอามาขายที่สุด</h1>
+<p>หลวงปู่ทวดมีคนต้องการกว้างที่สุด แต่หลวงพ่อกวยให้ส่วนผสมที่ดีกว่าสำหรับคนเริ่มขาย คือมีคนประมูลเกินครึ่ง ราคากลางสูงกว่าหลวงปู่ทวด และคนค้นหาเพิ่มขึ้น อันดับนี้คิดสำหรับทุนน้อยก่อน</p>
+</div></header>
+
+<main class="wrap">
+<nav aria-label="อันดับพระ 10 กลุ่ม"><ol class="tray" id="col-tray"></ol></nav>
+<p class="note">รูปทรงบนแผงเป็นภาพแทนเท่านั้น ใช้ดูพิมพ์หรือเทียบของแท้ไม่ได้ กดที่ชื่อเพื่อดูเหตุผล</p>
+
+<section aria-labelledby="col-h-rank">
+<h2 id="col-h-rank">อันดับพร้อมเหตุผล ลูกค้า และที่ขาย</h2>
+<p class="lead">ผมจัดอันดับจากโอกาสขายออก ราคาที่ปิดได้ ยอดค้นหา ขนาดตัวอย่าง และความเสี่ยงของปลอม เป็นการชั่งน้ำหนักของผมเอง ไม่ใช่สูตรคะแนน เส้นดำบนแถบคือค่าเฉลี่ยทั้งเว็บ DD-Pra ที่ 35%</p>
+<div class="sort" role="group" aria-label="เรียงลำดับ"><span>เรียงตาม</span>
+<button data-k="rank" aria-pressed="true">น่าขาย</button><button data-k="bid" aria-pressed="false">ขายออกง่าย</button><button data-k="price" aria-pressed="false">ราคากลางสูง</button><button data-k="search" aria-pressed="false">คนค้นหาเยอะ</button></div>
+<ol class="list" id="col-list"></ol>
+</section>
+
+<section aria-labelledby="col-h-plat">
+<h2 id="col-h-plat">ขายที่ไหนดี</h2>
+<p class="lead">เริ่มที่เว็บประมูลพระคู่กับ Facebook แล้วใช้ LINE ดูแลลูกค้าเก่า ลำดับนี้เป็นคำแนะนำของผม เพราะไม่มีสถิติยอดขายพระแยกตามแพลตฟอร์ม</p>
+<div class="scroll"><table class="platforms">
+<thead><tr><th>ช่องทาง</th><th>เหมาะกับ</th><th>ค่าใช้จ่ายและกฎ</th><th>คำแนะนำ</th></tr></thead>
+<tbody>
+<tr><th>1. DD-Pra</th><td data-l="เหมาะกับ:">พระหลักร้อยถึงหลักพัน คนซื้อตั้งใจมาหาพระอยู่แล้ว</td><td data-l="กฎ:"><a href="https://dd-pra.com/page.php?s=fees">สมาชิกที่ขายได้ปีละ 1,500 บาท</a> และ<a href="https://dd-pra.com/page.php?s=rules">ต้องคืนเงินเต็มถ้าไม่แท้ตลอดชีพ</a></td><td data-l="คำแนะนำ:">เริ่มที่นี่ เพราะเห็นราคาปิดย้อนหลังได้</td></tr>
+<tr><th>2. Facebook</th><td data-l="เหมาะกับ:">กลุ่มศิษย์ของแต่ละเกจิ และขายผ่านเพจของตัวเอง</td><td data-l="กฎ:">ไม่พบข้อห้ามขายพระทั่วไป แต่<a href="https://transparency.meta.com/policies/ad-standards/restricted-goods-services/historical-artifacts/">ห้ามโฆษณาขายวัตถุทางประวัติศาสตร์</a> โดยไม่ระบุว่าพระเก่านับด้วยไหม</td><td data-l="คำแนะนำ:">ใช้สร้างความน่าเชื่อถือ ลงรูปจริงทุกด้านและเงื่อนไขคืนเงิน</td></tr>
+<tr><th>3. LINE OA</th><td data-l="เหมาะกับ:">ลูกค้าเก่าและคนที่รอรุ่นเฉพาะ</td><td data-l="กฎ:"><a href="https://lineforbusiness.com/th/service/line-ads/LINEAdsGuideline">ถ้าจะยิง LINE Ads</a> ต้องมีหน้าร้านถาวรหรือเป็นนิติบุคคลที่น่าเชื่อถือ และห้ามอ้างโชคลาภ</td><td data-l="คำแนะนำ:">ใช้ปิดการขายและแจ้งของเข้าใหม่</td></tr>
+<tr><th>4. G-Pra, uamulet</th><td data-l="เหมาะกับ:">นักสะสมจำนวนมาก มีคนค้นชื่อเว็บราวเดือนละ 165,000 ครั้งต่อเว็บ</td><td data-l="กฎ:">ผมไม่มีข้อมูลค่าร้าน เพราะเข้าไปเก็บข้อมูลไม่ได้</td><td data-l="คำแนะนำ:">เปิดเทียบค่าร้านเองก่อน เหมาะเป็นขั้นต่อไป</td></tr>
+<tr><th>5. TikTok</th><td data-l="เหมาะกับ:">คลิปเล่าประวัติ วิธีดูพิมพ์ ให้คนรู้จักร้าน</td><td data-l="กฎ:"><a href="https://seller-th.tiktok.com/university/essay?knowledge_id=6837792714000129&amp;lang=en">กฎ TikTok Shop ไม่พูดถึงพระเครื่องตรง ๆ</a> และ<a href="https://khummai.com/fees">ค่าธรรมเนียมรวมอาจถึงราว 23%</a></td><td data-l="คำแนะนำ:">ใช้ทำคอนเทนต์ ถามฝ่ายผู้ขายก่อนเปิดขายในตะกร้า</td></tr>
+<tr><th>ไม่แนะนำ: Shopee</th><td data-l="เหมาะกับ:">อุปกรณ์อย่างกรอบพระมากกว่าตัวพระ แต่ให้ตรวจกฎก่อน</td><td data-l="กฎ:"><a href="https://help.shopee.co.th/portal/4/article/77249">นโยบายฉบับ 28 เม.ย. 2025 จัดพระเครื่องเป็นสินค้าห้ามขาย</a></td><td data-l="คำแนะนำ:">อย่าสร้างร้านหลักที่นี่ เสี่ยงถูกลบประกาศ</td></tr>
+</tbody></table></div>
+</section>
+
+<section aria-labelledby="col-h-avoid">
+<h2 id="col-h-avoid">ยังไม่ควรซื้อมาขาย</h2>
+<ul class="avoid">
+<li><strong>ท้าวเวสสุวรรณ</strong><br>คนค้นเดือนละ 60,500 ครั้ง แต่ประมูลออกแค่ 13% ราคากลาง 65 บาท (78 รายการ)</li>
+<li><strong>จตุคาม รวมถึงเหนือดวง วัดพุทไธศวรรย์</strong><br>ออก 13% (47 รายการ) และราคายังสับสนหลังข่าวจับอดีตเจ้าอาวาสเดือน ก.ย. 2026</li>
+<li><strong>หลวงพ่อพัฒน์ และหลวงปู่ศิลารุ่นใหม่</strong><br>ออก 41% ทั้งคู่ แต่ราคากลางแค่ 50 และ 100 บาท แทบไม่เหลือค่าแรง</li>
+<li><strong>พระสมเด็จวัดระฆังเก่า</strong><br>ดังมากแต่ปลอมมาก ราคาสูง และผมไม่มีอัตราขายออกมายืนยัน</li>
+</ul>
+</section>
+
+<section aria-labelledby="col-h-start">
+<h2 id="col-h-start">เริ่มแบบเสียหายน้อยที่สุด</h2>
+<ol class="steps">
+<li>เลือกหลวงพ่อกวย 1–2 รุ่น แล้วจดราคาปิดอย่างน้อย 20 รายการจาก<a href="https://www.dd-pra.com/auction_board?filter=ended">รายการที่ปิดประมูลแล้ว</a></li>
+<li>ซื้อชิ้นที่มีบัตรมาแล้ว 3–5 ชิ้น ตั้งเพดานซื้อไว้ราว 60% ของราคาปิด (เกณฑ์ที่ผมตั้งเอง เผื่อค่าธรรมเนียมและของค้าง)</li>
+<li>ตรวจเลขบัตรกับผู้ออกบัตรโดยตรง และขอเงื่อนไขคืนเงินเป็นข้อความ เพราะบัตรปลอมและบัตรที่ออกผิดก็มี</li>
+<li>เขียนประกาศด้วยข้อเท็จจริง คือ ชื่อเกจิ วัด ปี เนื้อ พิมพ์ ตำหนิ ราคา และเงื่อนไขคืน ไม่อ้างว่าบูชาแล้วรวย</li>
+<li>ถามสำนักงานเขตหรืออำเภอเรื่องใบอนุญาตค้าของเก่าก่อนทำเป็นอาชีพ เพราะน่าจะเข้าข่าย</li>
+</ol>
+</section>
+</main>
+
+<footer class="limits"><div class="wrap">
+<h2>ข้อมูลนี้ยังไม่ได้พิสูจน์ว่าจะกำไร</h2>
+<p>มีเพียง 19 รายการที่ขายได้และผู้ขายบอกต้นทุนไว้ ไม่มีรายการไหนได้ทุนคืน ตัวอย่างนี้เล็ก และ 12 รายการมาจากผู้ขายคนเดียว แต่ควรถือเป็นคำเตือน</p>
+<ul>
+<li><strong>อัตราขายออกและราคา</strong> คำนวณจาก <a href="https://www.dd-pra.com/auction_board?filter=ended">6,180 รายการที่ปิดประมูลบน DD-Pra</a> 22 ม.ค.–26 ธ.ค. 2026 นับจากชื่อในหัวข้อ จึงเป็นค่าประมาณ ไม่ได้ตรวจว่าแท้หรือจ่ายเงินจริง และส่วนใหญ่เป็นพระราคาถูก</li>
+<li><strong>ยอดค้นหา</strong> จาก Google Keyword Planner ในไทย เฉลี่ยต่อเดือน ธ.ค. 2025–พ.ย. 2026 คนค้นไม่ได้แปลว่าจะซื้อ</li>
+<li><strong>กลุ่มลูกค้า</strong> อิง<a href="https://rsuir-library.rsu.ac.th/bitstream/123456789/3249/1/THARATHORN%20CHAIYASAENG.pdf">แบบสอบถามผู้ซื้อพระ 426 คน ม.รังสิต</a> ซึ่งเป็นชาย 80.3% และอายุ 20–35 ปี 66.4% ส่วนความสนใจของคนจีนเป็น<a href="https://mgronline.com/specialscoop/detail/9660000012344">ความเห็นของคนค้าพระปี 2023</a> การจับคู่ลูกค้ากับพระแต่ละองค์เป็นการประเมินของผม</li>
+<li><strong>หลวงพ่อเงินและหลวงพ่อโสธร</strong> มีคนต้องการมาก แต่ไม่ได้อยู่ในอันดับ เพราะไม่มีอัตราขายออกให้เทียบ</li>
+</ul>
+</div></footer>
+
+</div>
+<script>
+{
+// สีลูกปัดยืมจากสีประจำวัน ใช้แยกแต่ละองค์เท่านั้น
+const D=[
+{n:'พระพิฆเนศ',s:'พิฆเนศ',v:110000,c:'#E58BB0',t:'#2A2145',tr:'พีค ส.ค.–ก.ย. ที่ 135,000',q:'คนค้นมากสุด และขายได้หลายวัย',f:'จี้ กำไล และองค์เล็กตั้งโต๊ะทำงาน',w:'คนทำงานสร้างสรรค์ นักเรียน คนเริ่มกิจการ',p:'TikTok แล้วปิดใน Facebook',k:'“พระพิฆเนศแต่ละปางต่างกันยังไง เลือกแบบไหนให้ตรงกับงาน”',r:'คู่แข่งเยอะ ต้องต่างที่ดีไซน์และความน่าเชื่อถือ'},
+{n:'พระแม่ลักษมี',s:'ลักษมี',v:49500,c:'#E9B52F',t:'#2A2145',tr:'พีค ส.ค. ที่ 60,500',q:'จับเรื่องความรักและการเงินได้ในองค์เดียว',f:'จี้และกำไลดีไซน์ใส่ได้ทุกวัน',w:'ผู้หญิงวัยทำงาน คนโสด',p:'TikTok, Instagram แล้วปิดใน LINE',k:'“จัดโต๊ะไหว้พระแม่ลักษมีแบบง่าย ทำที่ห้องได้”',r:'คำว่า “จี้พระแม่ลักษมี” ค้นแค่ 210 ครั้ง ต้องใช้คลิปสร้างความอยากได้'},
+{n:'ท้าวเวสสุวรรณ',s:'เวสสุวรรณ',v:60500,c:'#3E8E5A',t:'#fff',tr:'ลงจาก 60,500 เหลือ 49,500',q:'ฐานคนศรัทธาใหญ่ แต่กระแสเริ่มลง',f:'เหรียญ จี้ และองค์ตั้งบ้าน',w:'Gen X คนมีบ้าน คนทำงานกลางคืน',p:'Facebook เป็นหลัก',k:'“ตั้งท้าวเวสสุวรรณตรงไหนของบ้าน”',r:'อย่าซื้อรุ่นสะสมมาเก็งกำไร'},
+{n:'พญานาค',s:'พญานาค',v:49500,c:'#2F86C1',t:'#fff',tr:'ทรงตัว พีค ก.ค. ที่ 60,500',q:'ทำเป็นเครื่องประดับได้สวย ใส่ได้ทั้งชายหญิง',f:'แหวนและกำไล (แหวนพญานาคค้น 480 ครั้ง)',w:'คนศรัทธาสายพญานาค คนชอบเครื่องประดับ',p:'TikTok และ Facebook',k:'“ความหมายสีของพญานาคแต่ละตระกูล”',r:'ระบุวัสดุให้ตรง ถ้าชุบก็บอกว่าชุบ'},
+{n:'ปี่เซียะ',s:'ปี่เซียะ',v:12100,c:'#E8792B',t:'#2A2145',tr:'สูงช่วง ธ.ค.–ก.พ. ที่ 14,800',q:'คนค้นหาเป็นกำไลมากกว่าพญานาคและท้าวเวสสุวรรณ',f:'กำไลหิน (กำไลปี่เซียะค้น 720 ครั้ง)',w:'Gen Y คนค้าขาย คนไทยเชื้อสายจีน',p:'TikTok แล้วปิดใน LINE',k:'“ใส่ปี่เซียะข้างไหน หันหน้าไปทางไหน”',r:'ช่วงขายดีสั้น สต็อกให้พอดีตรุษจีน'},
+{n:'พญาครุฑ',s:'ครุฑ',v:18100,c:'#C73B36',t:'#fff',tr:'ทรงตัว',q:'ตลาดเล็กกว่า แต่สม่ำเสมอทั้งปี',f:'เหรียญและจี้ (เหรียญพญาครุฑค้น 1,600 ครั้ง)',w:'ข้าราชการ ผู้บริหาร เจ้าของธุรกิจ',p:'Facebook',k:'“ทำไมคนรับราชการนิยมพญาครุฑ”',r:'ถ้าเป็นรุ่นของวัด ต้องมีหลักฐานที่มา'},
+{n:'นางกวัก',s:'นางกวัก',v:8100,c:'#9C7BD1',t:'#2A2145',tr:'ลงเล็กน้อย',q:'คนซื้อชัดเจน คือคนมีร้าน',f:'องค์เล็กตั้งหน้าร้าน หรือชุดของขวัญเปิดร้าน',w:'แม่ค้า ร้านอาหาร ร้านออนไลน์',p:'กลุ่ม Facebook แม่ค้า',k:'“จัดมุมนางกวักหน้าร้านให้ดูไม่รก”',r:'ของแตกง่าย คิดค่าแพ็กและค่าเคลมไว้ด้วย'},
+{n:'พระราหู',s:'ราหู',v:8100,c:'#3B3560',t:'#fff',tr:'พุ่งเป็นช่วง พ.ย. ขึ้นถึง 18,100',q:'ขายเฉพาะช่วงที่คนพูดถึง',f:'ชุดไหว้และเหรียญพกพา',w:'คนที่ติดตามดวงและดาวย้าย',p:'TikTok ช่วงมีกระแส',k:'“ไหว้พระราหูใช้อะไรบ้าง”',r:'หมดช่วงแล้วขายยาก รับพรีออเดอร์ดีกว่าสต็อก'}
+];
+const f=n=>n.toLocaleString('en-US'),$=q=>document.querySelector(q);
+$('#mu-list').innerHTML=D.map((d,i)=>`<li class="item" id="mu-m${i+1}"><div class="bead" style="--c:${d.c};--t:${d.t}" aria-label="อันดับ ${i+1}">${i+1}</div><div><h3>${d.n}</h3><p class="verdict">${d.q}</p><p class="vol"><b>${f(d.v)}</b> ครั้งต่อเดือน ${d.tr}</p>
+<dl class="facts"><div><dt>ทำเป็นสินค้าอะไร</dt><dd>${d.f}</dd></div><div><dt>ขายใคร</dt><dd>${d.w}</dd></div><div><dt>ขายที่ไหน</dt><dd>${d.p}</dd></div><div><dt>คลิปแรกที่ควรทำ</dt><dd>${d.k}</dd></div><div class="risk"><dt>ระวัง</dt><dd>${d.r}</dd></div></dl></div></li>`).join('');
+// กำไล: พื้นที่ลูกปัดแปรตามยอดค้นหา
+const X=360,Y=300,R=178,P=[],r=v=>62*Math.sqrt(v/110000);
+D.forEach((d,i)=>{const a=(-90+i*45)*Math.PI/180;P.push({d,i,a,x:X+R*Math.cos(a),y:Y+R*Math.sin(a),r:r(d.v)})});
+let small='';for(let k=0;k<48;k++){const a=k*7.5*Math.PI/180,x=X+R*Math.cos(a),y=Y+R*Math.sin(a);if(P.every(p=>Math.hypot(p.x-x,p.y-y)>p.r+11))small+=`<circle cx="${x}" cy="${y}" r="9" fill="#B9ABD9"/>`}
+$('#mu-brace').innerHTML=`<defs><radialGradient id="g" cx=".32" cy=".28" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><circle cx="${X}" cy="${Y}" r="${R}" fill="none" stroke="#8C7BB5" stroke-width="3"/>${small}`+P.map(p=>{const c=Math.cos(p.a),s=Math.sin(p.a),o=R+p.r+14,an=Math.abs(c)<.2?'middle':c>0?'start':'end',ly=Y+o*s+(Math.abs(c)<.2?(s>0?26:-4):10);
+return `<a href="#mu-m${p.i+1}" aria-label="${p.d.n} ${f(p.d.v)} ครั้งต่อเดือน"><circle cx="${p.x}" cy="${p.y}" r="${p.r}" fill="${p.d.c}"/><circle cx="${p.x}" cy="${p.y}" r="${p.r}" fill="url(#g)"/><text x="${X+o*c}" y="${ly}" text-anchor="${an}">${p.d.s}</text></a>`}).join('');
+// ข้อมูลรายเดือนเริ่ม ธ.ค. 2025
+const M=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'],T={'พระพิฆเนศ':[90500,110000,90500,110000,90500,110000,110000,110000,135000,135000,110000,110000],'พระแม่ลักษมี':[40500,40500,40500,49500,49500,49500,40500,40500,60500,49500,49500,40500],'ปี่เซียะ':[14800,14800,14800,12100,9900,9900,12100,9900,9900,9900,9900,12100],'พระราหู':[4400,6600,6600,12100,6600,5400,5400,5400,8100,5400,5400,18100],'ปีชง':[14800,49500,22200,9900,6600,5400,4400,4400,4400,3600,4400,8100]};
+$('#mu-season').innerHTML='<thead><tr><th></th>'+M.map(m=>`<th scope="col">${m}</th>`).join('')+'</tr></thead><tbody>'+Object.entries(T).map(([k,a])=>{const b=[...a.slice(1),a[0]],x=Math.max(...a);return `<tr><th scope="row">${k}</th>`+b.map(v=>{const z=v/x;return `<td style="background:color-mix(in srgb,#4B2E91 ${Math.round(z*z*100)}%,#F3F1F9);color:${z>.72?'#fff':'#2A2145'}">${(v/1000).toFixed(v<100000?1:0)}</td>`}).join('')+'</tr>'}).join('')+'</tbody>';
+}
+{
+// shape = ภาพแทนบนแผงเท่านั้น
+const S={rect:'<rect class="piece" x="15" y="5" width="70" height="108" rx="3"/>',sema:'<path class="piece" d="M50 3 C62 18 90 20 88 42 C86 72 78 98 50 116 C22 98 14 72 12 42 C10 20 38 18 50 3Z"/>',arch:'<path class="piece" d="M14 114V52C14 26 34 12 50 3C66 12 86 26 86 52V114Z"/>',round:'<circle class="piece" cx="50" cy="60" r="43"/>',oval:'<ellipse class="piece" cx="50" cy="59" rx="39" ry="54"/>',tri:'<path class="piece" d="M50 4L93 113H7Z"/>',soft:'<rect class="piece" x="13" y="8" width="74" height="104" rx="26"/>'};
+const D=[
+{n:'หลวงพ่อกวย',w:'วัดโฆสิตาราม',s:'rect',bid:54,c:259,price:445,search:27100,trend:'กำลังขึ้น',v:'ขายออกเกินครึ่ง ราคาดี และตัวอย่างใหญ่ที่สุดในกลุ่มนี้',
+ why:'ชิ้นที่ระบุว่ามีบัตรรับรองประมูลออก 97% (71 รายการ) ส่วนที่ไม่มีออก 38%',m:'พระสมเด็จ พิมพ์ใหญ่ ปี 2515 เคยปิด 1,550 บาท คำว่า “ขุนแผนหลวงพ่อกวย” มีคนค้นเดือนละ 4,400 ครั้ง',who:'นักสะสมสายหลวงพ่อกวย และคนซื้อไปปล่อยต่อ คนค้าพระบอกว่าคนจีนก็สนใจ',where:'DD-Pra ก่อน แล้วกลุ่ม Facebook สายหลวงพ่อกวย',r:'มีของปลอมและของผลิตโดยไม่ได้รับอนุญาต ซื้อเฉพาะชิ้นที่ตรวจบัตรได้'},
+{n:'หลวงปู่ทวด',w:'วัดช้างให้',s:'sema',bid:51,c:54,price:250,search:49500,trend:'ลงเล็กน้อย',v:'คนรู้จักกว้างที่สุด ขายให้คนทั่วไปได้ง่าย',
+ why:'เป็นชื่อเดียวที่ทั้งดังที่สุดและมีคนประมูลเกินครึ่ง',m:'หลังหนังสือ พิมพ์ก้ามปู ปี 2508 ปิด 250–310 บาท เสมาหูขีด ปี 2511 พร้อมบัตร 1,700 บาท เม็ดแตง ปี 2506 พร้อมบัตร 2,000 บาท',who:'คนที่หาพระติดตัวหรือซื้อเป็นของขวัญ และนักสะสมรุ่นปี 2505–2511',where:'Facebook และ LINE สำหรับคนทั่วไป DD-Pra สำหรับนักสะสม',r:'รุ่นเก่าราคาแพงปลอมเยอะ เลี่ยงเนื้อว่าน 2497 จนกว่าจะดูเป็น'},
+{n:'พระพุทธชินราช',w:'',s:'arch',bid:57,c:129,price:230,search:49500,trend:'ทรงตัว',v:'ออกง่าย เหมาะหมุนเงิน แต่กำไรต่อชิ้นบาง',
+ why:'ขายออกมากกว่าหลวงพ่อกวยเล็กน้อย แต่ราคากลางเหลือราวครึ่งเดียว',m:'ยังไม่มีราคาปิดแยกรุ่นที่ผมยืนยันได้ ให้จดราคาปิดเองก่อนซื้อ',who:'คนศรัทธาทั่วไปที่ไม่ยึดติดเกจิ และคนเริ่มสะสม',where:'DD-Pra และ Facebook ขายเป็นชุดเพื่อประหยัดค่าส่ง',r:'ยอดค้นหารวมคนที่ไปไหว้องค์จริงที่พิษณุโลกด้วย'},
+{n:'หลวงปู่ดู่',w:'วัดสะแก',s:'round',bid:50,c:34,price:470,search:18100,trend:'ทรงตัว',v:'ราคากลางดี และมีกลุ่มศิษย์ชัดเจน',
+ why:'ราคากลางสูงกว่าหลวงพ่อกวยเล็กน้อย แต่ตัวอย่างน้อย จึงมั่นใจได้ไม่เท่า',m:'พระประทานพร ปี 2527 เนื้อผง ปิด 470 บาท ลูกอมผงมณีรัตน์ ปี 2527 ปิด 540 บาท',who:'ลูกศิษย์และคนที่ศรัทธาคำสอนหลวงปู่ดู่',where:'กลุ่ม Facebook สายวัดสะแก แล้ว DD-Pra',r:'ตัวเลขมีพระของหลวงปู่สีห์ปนอยู่บางส่วน'},
+{n:'หลวงพ่อฤๅษีลิงดำ',w:'วัดท่าซุง',s:'soft',bid:64,c:37,price:357,search:3600,trend:'ทรงตัว',v:'ขายออกสูงสุดในตาราง แต่ตลาดแคบ',
+ why:'กลุ่มศิษย์ตามเก็บจริง แต่ตัวอย่างน้อยและคนค้นหาน้อย',m:'พระคำข้าว รุ่น 1 เป็นรุ่นที่มีคนเข้าดูมากในร้านออนไลน์แห่งหนึ่ง',who:'ลูกศิษย์สายวัดท่าซุง',where:'กลุ่ม Facebook ของสายวัดท่าซุง แล้ว DD-Pra',r:'คนนอกกลุ่มซื้อน้อย อย่าสต็อกเยอะ'},
+{n:'หลวงพ่อรวย',w:'วัดตะโก',s:'oval',bid:43,c:72,price:180,search:9900,trend:'ลง',v:'ชื่อเป็นมงคล เหมาะขายคนค้าขาย',
+ why:'ขายออกสูงกว่าค่าเฉลี่ยเว็บ และเลือกรุ่นเก่าแล้วราคาดีกว่าราคากลางมาก',m:'รุ่นแรก ปี 2498 พิมพ์ประภามณฑล พร้อมบัตร ปิด 469–519 บาท',who:'พ่อค้าแม่ค้า เจ้าของกิจการ คนค้าพระบอกว่าคนจีนชอบชื่อนี้',where:'Facebook และ LINE',r:'ห้ามอ้างว่าบูชาแล้วรวย และเลี่ยงรุ่นใหม่ที่ผลิตเยอะ'},
+{n:'หลวงพ่อเกษม',w:'',s:'round',bid:51,c:81,price:185,search:9900,trend:'ทรงตัว',v:'ออกได้เรื่อย ๆ แต่ราคาต่ำ',
+ why:'ประมูลออกครึ่งหนึ่ง ใช้เติมร้านให้มีของราคาเข้าถึงง่าย',m:'ราคาสูงสุดที่ปิดได้คือ 1,700 บาท ยังไม่มีราคาแยกรุ่นที่ยืนยันได้',who:'คนเริ่มสะสม และคนที่ศรัทธาหลวงพ่อเกษม',where:'DD-Pra ขายคู่กับชิ้นอื่น',r:'ราคากลาง 185 บาท ถ้าส่งตรวจออกบัตรเองจะไม่คุ้ม'},
+{n:'หลวงปู่โต๊ะ',w:'วัดประดู่ฉิมพลี',s:'soft',bid:30,c:176,price:280,search:8100,trend:'ลง',v:'ทุน 2,000–10,000 บาทต่อชิ้น ค่อยเริ่ม',
+ why:'ภาพรวมออกแค่ 30% แต่ชิ้นที่มีบัตรออก 72% (25 รายการ)',m:'เหรียญเยือนอินเดีย ปี 2519 พร้อมบัตรสมาคม ปิด 5,310 และ 6,010 บาท',who:'นักสะสมที่มีกำลังซื้อ และร้านที่ขายต่อให้คนจีน',where:'DD-Pra ก่อน แล้วดูเว็บพระใหญ่เมื่อขายเป็น',r:'มีคดีของปลอมในปี 2026 ชิ้นไม่มีบัตรไม่ควรซื้อ'},
+{n:'หลวงปู่ทิม',w:'วัดละหารไร่',s:'oval',bid:25,c:24,price:665,search:8100,trend:'ลง',v:'กำไรต่อชิ้นอาจสูง แต่ต้องดูพระเป็น',
+ why:'มีชิ้นที่ปิดสูงสุดในข้อมูล แต่ขายออกแค่ 1 ใน 4 และตัวอย่างน้อยมาก',m:'พระปิดตาสาริกา ปี 2518 พร้อมบัตร ปิด 12,100 บาท',who:'นักสะสมทุนหนา คนค้าพระบอกว่าขุนแผนพรายกุมารเป็นที่นิยมของคนจีน',where:'เว็บพระที่มีระบบรับประกัน หรือขายผ่านร้านที่รู้จัก',r:'ปลอมเยอะและแพง ไม่ใช่ของชุดแรก'},
+{n:'หลวงพ่อคูณ',w:'วัดบ้านไร่',s:'tri',bid:26,c:178,price:125,search:22200,trend:'ค่อนข้างทรงตัว',v:'คนค้นเยอะ แต่ของล้น ต้องเลือกรุ่น',
+ why:'ออกแค่ 26% ถ้าซื้อเหมาจะค้าง แต่บางรุ่นได้ราคาหลายเท่าของราคากลาง',m:'นางพญาคูณลาภ ปี 2517 ปิด 690–860 บาท เหรียญเพชรน้ำเอก ปี 2536 ปิด 919 บาท',who:'คนศรัทธาทั่วไป โดยเฉพาะคนอีสาน (ผมประเมินเอง)',where:'Facebook แล้ว DD-Pra เฉพาะรุ่นที่มีราคาปิด',r:'อย่าซื้อเพราะชื่ออย่างเดียว'}
+].map((d,i)=>({...d,rank:i+1}));
+const f=n=>n.toLocaleString('en-US'),$=q=>document.querySelector(q);
+$('#col-tray').innerHTML=D.map(d=>`<li><a href="#col-p${d.rank}"><svg viewBox="0 0 100 120" aria-hidden="true">${S[d.s]}<text x="50" y="${d.s=='tri'?88:74}">${d.rank}</text></svg><span class="name">${d.n}</span></a></li>`).join('');
+const card=d=>`<li class="item" id="col-p${d.rank}"><div class="rank" aria-label="อันดับ ${d.rank}">${d.rank}</div><div><h3>${d.n} ${d.w}</h3><p class="verdict">${d.v}</p>
+<dl class="nums"><div><dt>มีคนประมูลได้</dt><dd>${d.bid}% <small>จาก ${d.c} รายการ${d.c<100?' (ตัวอย่างน้อย)':''}</small></dd><div class="bar${d.bid<35?' low':''}" aria-hidden="true"><i style="width:${d.bid}%"></i><b></b></div></div>
+<div><dt>ราคากลางที่ปิดได้</dt><dd>${f(d.price)} บาท</dd></div><div><dt>ค้นใน Google ต่อเดือน</dt><dd>${f(d.search)}<br><small>${d.trend}</small></dd></div></dl>
+<dl class="facts"><div><dt>ทำไมอยู่อันดับนี้</dt><dd>${d.why}</dd></div><div><dt>รุ่นและราคาที่ใช้เทียบ</dt><dd>${d.m}</dd></div><div><dt>ขายใคร</dt><dd>${d.who}</dd></div><div><dt>ขายที่ไหน</dt><dd>${d.where}</dd></div><div class="risk"><dt>ระวัง</dt><dd>${d.r}</dd></div></dl></div></li>`;
+const show=k=>$('#col-list').innerHTML=[...D].sort((a,b)=>k=='rank'?a.rank-b.rank:b[k]-a[k]||a.rank-b.rank).map(card).join('');
+show('rank');
+document.querySelectorAll('.sort button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.sort button').forEach(x=>x.setAttribute('aria-pressed',x==b));show(b.dataset.k)});
+}
+{
+const T=['mu','col'],$=i=>document.getElementById(i);
+const open=k=>T.forEach(t=>{const on=t==k;$(t+'-page').hidden=!on;$(t+'-tab').setAttribute('aria-selected',on);$(t+'-tab').tabIndex=on?0:-1});
+const go=k=>{open(k);history.replaceState(null,'','#'+k);scrollTo({top:0,behavior:'instant'})};
+T.forEach((t,i)=>{$(t+'-tab').onclick=()=>go(t);$(t+'-tab').onkeydown=e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){const o=T[1-i];go(o);$(o+'-tab').focus()}}});
+const h=location.hash.slice(1);open(h.startsWith('col')?'col':'mu');
+if(h.includes('-'))$(h)?.scrollIntoView();
+}
+</script>
+</body>
+</html>
